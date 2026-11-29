@@ -1,5 +1,3 @@
-Ayos na po. Apat na backtick (````) na ang ginamit kong pambalot sa labas, kaya hindi na mapuputol sa YAML block. I-copy mo lang lahat ng nasa loob at i-paste sa README.md mo:
-
 
 <h2 align="center">Rica Gin Mojado</h2>
 
