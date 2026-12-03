@@ -1,4 +1,4 @@
-﻿<p align="center">
+<p align="center">
   <img src="./pixel-room.svg" width="620" alt="Animated Japanese pixel room: a programmer walks on tatami while my latest repos scroll on the laptop" />
 </p>
 
