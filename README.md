@@ -11,6 +11,12 @@
   <a href="https://www.facebook.com/profile.php?id=61550826484401"><img src="https://cdn.simpleicons.org/facebook/1877F2" width="44" alt="Facebook" /></a>
   &nbsp;
   <a href="https://github.com/helloworld201212"><img src="https://skillicons.dev/icons?i=github" width="44" alt="GitHub" /></a>
+  &nbsp;
+  <!-- Discord: palitan ang # ng link mo, hal. https://discord.com/users/YOUR_USER_ID -->
+  <a href="#"><img src="https://skillicons.dev/icons?i=discord" width="44" alt="Discord" /></a>
+  &nbsp;
+  <!-- LinkedIn: palitan ang # ng link mo, hal. https://www.linkedin.com/in/your-name -->
+  <a href="#"><img src="https://skillicons.dev/icons?i=linkedin" width="44" alt="LinkedIn" /></a>
 </p>
 
 <hr />
@@ -24,6 +30,6 @@
 
 <h3 align="center">GitHub Stats</h3>
 <p align="center">
-  <img src="./stats.svg" width="420" alt="GitHub stats" />
-  <img src="./top-langs.svg" width="420" alt="Most used languages" />
+  <img src="./stats.svg" width="49%" alt="GitHub stats" />
+  <img src="./top-langs.svg" width="49%" alt="Most used languages" />
 </p>
