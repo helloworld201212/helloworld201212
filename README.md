@@ -1,11 +1,15 @@
 <p align="center">
-  <img src="./pixel-room.svg" width="880" alt="Rica's pixel room" />
+  <img src="./pixel-room.svg" width="620" alt="Rica's pixel room" />
 </p>
+
+<hr />
 
 <h3 align="center">Languages & Tools</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=php,js,dart,python,html,css,flutter,firebase,mysql,flask,tensorflow,git,github,docker,vercel,vscode&perline=8&theme=dark" alt="Languages and tools" />
 </p>
+
+<hr />
 
 <h3 align="center">Contact Me</h3>
 <p align="center">
