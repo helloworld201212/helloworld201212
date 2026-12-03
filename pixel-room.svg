@@ -2,8 +2,8 @@
 <style>
   text { font-family: "Courier New", Consolas, monospace; }
   .scr text { font-size: 10.5px; fill: #7ee787; font-weight: 700; }
-  .scroll { animation: scroll 12.8s linear infinite; }
-  @keyframes scroll { from { transform: translateY(0); } to { transform: translateY(-112px); } }
+  .scroll { animation: scroll 14.4s linear infinite; }
+  @keyframes scroll { from { transform: translateY(0); } to { transform: translateY(-126px); } }
   .tw { animation: tw 2.6s steps(2) infinite; }
   @keyframes tw { 50% { opacity: .15; } }
   .glow { animation: glow 3s ease-in-out infinite; }
@@ -85,7 +85,7 @@
 <rect x="356" y="134" width="228" height="122" fill="#3a3f4b"/>
 <rect x="364" y="142" width="212" height="106" fill="#0b0f14"/>
 <g clip-path="url(#screen)" class="scr">
-  <g class="scroll"><g transform="translate(374,160)"><text x="0" y="0">$ ls ~/repos</text><text x="0" y="14">&gt; Mojado_Flutter_FinalProject</text><text x="0" y="28">&gt; Mojado_KitchenUtensils_Classi…</text><text x="0" y="42">&gt; Mojado_KitchenUtensils_Fireba…</text><text x="0" y="56">&gt; Flutter_Widget_UIComponents</text><text x="0" y="70">&gt; Mojado_IT120_Act1</text><text x="0" y="84">$ git push origin main</text><text x="0" y="98"></text></g><g transform="translate(374,272)"><text x="0" y="0">$ ls ~/repos</text><text x="0" y="14">&gt; Mojado_Flutter_FinalProject</text><text x="0" y="28">&gt; Mojado_KitchenUtensils_Classi…</text><text x="0" y="42">&gt; Mojado_KitchenUtensils_Fireba…</text><text x="0" y="56">&gt; Flutter_Widget_UIComponents</text><text x="0" y="70">&gt; Mojado_IT120_Act1</text><text x="0" y="84">$ git push origin main</text><text x="0" y="98"></text></g></g>
+  <g class="scroll"><g transform="translate(374,160)"><text x="0" y="0">$ ls ~/repos</text><text x="0" y="14">&gt; portfolio_system</text><text x="0" y="28">&gt; Mojado_Flutter_FinalProject</text><text x="0" y="42">&gt; Mojado_KitchenUtensils_Classi…</text><text x="0" y="56">&gt; Mojado_KitchenUtensils_Fireba…</text><text x="0" y="70">&gt; Flutter_Widget_UIComponents</text><text x="0" y="84">&gt; Mojado_IT120_Act1</text><text x="0" y="98">$ git push origin main</text><text x="0" y="112"></text></g><g transform="translate(374,286)"><text x="0" y="0">$ ls ~/repos</text><text x="0" y="14">&gt; portfolio_system</text><text x="0" y="28">&gt; Mojado_Flutter_FinalProject</text><text x="0" y="42">&gt; Mojado_KitchenUtensils_Classi…</text><text x="0" y="56">&gt; Mojado_KitchenUtensils_Fireba…</text><text x="0" y="70">&gt; Flutter_Widget_UIComponents</text><text x="0" y="84">&gt; Mojado_IT120_Act1</text><text x="0" y="98">$ git push origin main</text><text x="0" y="112"></text></g></g>
 </g>
 <rect x="462" y="256" width="16" height="6" fill="#3a3f4b"/><rect x="444" y="258" width="52" height="4" fill="#2b3140"/>
 <!-- keyboard + mug -->
