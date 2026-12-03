@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/pixel-room?username=helloworld201212&mode=dark" width="880" alt="Rica's pixel room" />
-</p>
+
 
 <h3 align="center">Languages & Tools</h3>
 <p align="center">
